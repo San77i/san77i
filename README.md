@@ -1,7 +1,7 @@
 
 # Hola! soy Santiago! <img src="https://www.emojiall.com/images/240/telegram/1f44b.gif" alt="Logo" width="30">
 
-## Sobre mi.
+## Sobre mi. 🚀
 Soy un profesional de la tecnología con más de 20 años de experiencia en infraestructura y soporte informático. En transición al desarrollo de software.
 
 Apasionado por la tecnología, siempre en busca de nuevos conocimientos. Fuera del trabajo, disfruto pasar tiempo de calidad con mi familia y mi hija, 
@@ -63,3 +63,30 @@ Liderazgo de equipos, gestión de proyectos, soporte técnico integral.
 
 ## Proyectos personales
  Estoy en constante desarrollo de mi proyecto TecnoSOS.net y de CSoft Argentina, donde aplico mis conocimientos en infraestructura y lo que voy aprendiendo en mi transiciónal desarrollo de software. Brindamos soporte para crear soluciones tecnológicas eficientes.
+
+
+## Contacto
+<p>
+  <a href="https://www.linkedin.com/in/santiago-matias-benitez-a83311210" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <b><a href="https://www.linkedin.com/in/santiago-matias-benitez-a83311210" target="_blank">santiago-matias-benitez</a></b>
+</p>
+
+<p>
+  <a href="https://github.com/San77i" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+  <b><a href="https://github.com/San77i" target="_blank">San77i</a></b>
+</p>
+
+<p>
+  <a href="mailto:santiago.mb@hotmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+  <b>santiago.mb@hotmail.com</b>
+</p>
+ 
+## Feedback
+
+Puedes dejarme un comentario en sanattaque@gmail.com ó en santiago.mb@hotmail.com
