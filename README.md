@@ -55,7 +55,7 @@ A lo largo de mi carrera, he tenido la oportunidad de liderar y participar en pr
 
     Coordinador técnico, Implementación sistema GPRS Personal (Goya, 2004): Lideré el equipo encargado de la implementación del sistema de redes de 2.4Ghz para Personal Argentina.
 
-
+<p = align='center'><img src="https://profile-counter.deno.dev/san77i/count.svg" alt="Key:: Visitor's Count" /></p>
 
 ## Otras habilidades
 Liderazgo de equipos, gestión de proyectos, soporte técnico integral.
@@ -86,6 +86,7 @@ Liderazgo de equipos, gestión de proyectos, soporte técnico integral.
   </a>
   <b>santiago.mb@hotmail.com</b>
 </p>
+
  
 ## Feedback
 
