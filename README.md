@@ -47,13 +47,16 @@ relajarme con algunos videojuegos, escuchar música o tocar instrumentos y, por 
 ## Experiencia profesional 
 A lo largo de mi carrera, he tenido la oportunidad de liderar y participar en proyectos de gran escala que han dejado una huella significativa:
 
-    Socio y encargado de TecnoSOS.net: Actualmente, lidero el desarrollo y soporte técnico de mi propio proyecto.
+<p> Socio y encargado de TecnoSOS.net: Actualmente, lidero el desarrollo y soporte técnico de mi propio proyecto.</p>
 
-    Implementación Internet Satelital ARSAT (2017): Coordiné la implementación de una red de internet satelital en escuelas rurales a nivel regional.
+<p>Implementación Internet Satelital ARSAT (2017): Coordiné la implementación de una red de internet satelital
+    en escuelas rurales a nivel regional.</p>
 
-    Encargado y Coordinador, Implementación Plataforma SUBE (Santa Fe, 2012-2015): Fui responsable de la implementación de la plataforma SUBE en la ciudad de Santa Fe.
+<p> Encargado y Coordinador, Implementación Plataforma SUBE (Santa Fe, 2012-2015): Fui responsable de la implementación </p>
+       <p>de la plataforma SUBE en la ciudad de Santa Fe.</p>
 
-    Coordinador técnico, Implementación sistema GPRS Personal (Goya, 2004): Lideré el equipo encargado de la implementación del sistema de redes de 2.4Ghz para Personal Argentina.
+<p>Coordinador técnico, Implementación sistema GPRS Personal (Goya, 2004): Lideré el equipo encargado de la 
+    implementación del sistema de redes de 2.4Ghz para Personal Argentina.</p>
 
 <p = align='center'><img src="https://profile-counter.deno.dev/san77i/count.svg" alt="Key:: Visitor's Count" /></p>
 
